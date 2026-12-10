@@ -34,6 +34,13 @@
       "subCategory": "科學技術與社會",
       "name": "科技-永續發展與淨零趨勢",
       "credits": 2
+    },
+    {
+      "semester": "114-2",
+      "category": "通識",
+      "subCategory": "歷史文明與藝術",
+      "name": "歷史-台灣飲食文化史探討",
+      "credits": 2
     }
   ],
   "thresholds": {
