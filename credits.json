@@ -48,6 +48,13 @@
       "subCategory": "",
       "name": "資訊管理專題報告寫作",
       "credits": 1
+    },
+    {
+      "semester": "114-2",
+      "category": "專業必修",
+      "subCategory": "",
+      "name": "財報分析",
+      "credits": 3
     }
   ],
   "thresholds": {
