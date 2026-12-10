@@ -111,6 +111,13 @@
       "subCategory": "",
       "name": "行動商務",
       "credits": 3
+    },
+    {
+      "semester": "115-1",
+      "category": "共同必修",
+      "subCategory": "外語",
+      "name": "外語-俄文（一）",
+      "credits": 2
     }
   ],
   "thresholds": {
