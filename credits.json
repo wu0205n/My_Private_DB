@@ -118,6 +118,13 @@
       "subCategory": "外語",
       "name": "外語-俄文（一）",
       "credits": 2
+    },
+    {
+      "semester": "115-1",
+      "category": "專業必修",
+      "subCategory": "",
+      "name": "專題製作",
+      "credits": 1
     }
   ],
   "thresholds": {
