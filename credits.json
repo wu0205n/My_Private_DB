@@ -1,0 +1,8 @@
+{
+  "courses": [],
+  "thresholds": {
+    "english": false,
+    "cert": false,
+    "service": false
+  }
+}
