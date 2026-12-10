@@ -27,6 +27,13 @@
       "subCategory": "外語",
       "name": "外語-俄文（二）",
       "credits": 2
+    },
+    {
+      "semester": "114-2",
+      "category": "通識",
+      "subCategory": "科學技術與社會",
+      "name": "科技-永續發展與淨零趨勢",
+      "credits": 2
     }
   ],
   "thresholds": {
