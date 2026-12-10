@@ -62,6 +62,13 @@
       "subCategory": "",
       "name": "資料分析與應用",
       "credits": 3
+    },
+    {
+      "semester": "114-2",
+      "category": "專業必修",
+      "subCategory": "",
+      "name": "資料庫管理",
+      "credits": 4
     }
   ],
   "thresholds": {
