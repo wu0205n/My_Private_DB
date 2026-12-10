@@ -160,6 +160,13 @@
       "subCategory": "歷史文明與藝術",
       "name": "人文-中西藝術鑑賞與創作",
       "credits": 2
+    },
+    {
+      "semester": "115-1",
+      "category": "專業選修",
+      "subCategory": "",
+      "name": "網站資料庫應用",
+      "credits": 3
     }
   ],
   "thresholds": {
