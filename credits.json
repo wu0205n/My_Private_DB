@@ -69,6 +69,13 @@
       "subCategory": "",
       "name": "資料庫管理",
       "credits": 4
+    },
+    {
+      "semester": "114-2",
+      "category": "院必修",
+      "subCategory": "",
+      "name": "管理與永續發展",
+      "credits": 2
     }
   ],
   "thresholds": {
