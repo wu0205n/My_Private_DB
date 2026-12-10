@@ -5,6 +5,13 @@
       "category": "共同必修",
       "name": "英語（一）",
       "credits": 2
+    },
+    {
+      "semester": "抵免/轉學",
+      "category": "專業必修",
+      "subCategory": "",
+      "name": "計算機概論",
+      "credits": 2
     }
   ],
   "thresholds": {
