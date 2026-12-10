@@ -146,6 +146,13 @@
       "subCategory": "",
       "name": "物件導向語言設計",
       "credits": 4
+    },
+    {
+      "semester": "115-1",
+      "category": "通識",
+      "subCategory": "科學技術與社會",
+      "name": "自然-地球環境變遷",
+      "credits": 2
     }
   ],
   "thresholds": {
