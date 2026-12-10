@@ -104,6 +104,13 @@
       "subCategory": "",
       "name": "資料視覺化",
       "credits": 3
+    },
+    {
+      "semester": "114-2",
+      "category": "專業選修",
+      "subCategory": "",
+      "name": "行動商務",
+      "credits": 3
     }
   ],
   "thresholds": {
