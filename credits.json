@@ -90,6 +90,13 @@
       "subCategory": "",
       "name": "作業系統",
       "credits": 3
+    },
+    {
+      "semester": "抵免/轉學",
+      "category": "專業選修",
+      "subCategory": "",
+      "name": "商業套裝軟體",
+      "credits": 3
     }
   ],
   "thresholds": {
