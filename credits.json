@@ -1,5 +1,12 @@
 {
-  "courses": [],
+  "courses": [
+    {
+      "semester": "抵免/轉學",
+      "category": "共同必修",
+      "name": "英語（一）",
+      "credits": 2
+    }
+  ],
   "thresholds": {
     "english": false,
     "cert": false,
