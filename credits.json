@@ -125,6 +125,13 @@
       "subCategory": "",
       "name": "專題製作（一）",
       "credits": 1
+    },
+    {
+      "semester": "115-1",
+      "category": "專業必修",
+      "subCategory": "",
+      "name": "資訊應用實務",
+      "credits": 3
     }
   ],
   "thresholds": {
