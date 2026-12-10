@@ -20,6 +20,13 @@
       "subCategory": "外語",
       "name": "英語（二）",
       "credits": 2
+    },
+    {
+      "semester": "114-2",
+      "category": "共同必修",
+      "subCategory": "外語",
+      "name": "外語-俄文（二）",
+      "credits": 2
     }
   ],
   "thresholds": {
