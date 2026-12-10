@@ -132,6 +132,13 @@
       "subCategory": "",
       "name": "資訊應用實務",
       "credits": 3
+    },
+    {
+      "semester": "115-1",
+      "category": "專業必修",
+      "subCategory": "",
+      "name": "企業資源規劃",
+      "credits": 4
     }
   ],
   "thresholds": {
