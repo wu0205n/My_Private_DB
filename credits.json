@@ -139,6 +139,13 @@
       "subCategory": "",
       "name": "企業資源規劃",
       "credits": 4
+    },
+    {
+      "semester": "115-1",
+      "category": "專業必修",
+      "subCategory": "",
+      "name": "物件導向語言設計",
+      "credits": 4
     }
   ],
   "thresholds": {
