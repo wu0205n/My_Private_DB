@@ -167,6 +167,13 @@
       "subCategory": "",
       "name": "網站資料庫應用",
       "credits": 3
+    },
+    {
+      "semester": "115-1",
+      "category": "專業選修",
+      "subCategory": "",
+      "name": "運籌管理",
+      "credits": 3
     }
   ],
   "thresholds": {
