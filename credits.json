@@ -83,6 +83,13 @@
       "subCategory": "體育",
       "name": "體育（桌球）",
       "credits": 2
+    },
+    {
+      "semester": "抵免/轉學",
+      "category": "專業選修",
+      "subCategory": "",
+      "name": "作業系統",
+      "credits": 3
     }
   ],
   "thresholds": {
