@@ -76,6 +76,13 @@
       "subCategory": "",
       "name": "管理與永續發展",
       "credits": 2
+    },
+    {
+      "semester": "114-2",
+      "category": "共同必修",
+      "subCategory": "體育",
+      "name": "體育（桌球）",
+      "credits": 2
     }
   ],
   "thresholds": {
