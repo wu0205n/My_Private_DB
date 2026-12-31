@@ -188,6 +188,13 @@
       "subCategory": "",
       "name": "資訊安全",
       "credits": 3
+    },
+    {
+      "semester": "115-2",
+      "category": "專業選修",
+      "subCategory": "",
+      "name": "策略管理",
+      "credits": 3
     }
   ],
   "thresholds": {
