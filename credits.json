@@ -230,6 +230,13 @@
       "subCategory": "",
       "name": "職涯經營與發展",
       "credits": 2
+    },
+    {
+      "semester": "115-2",
+      "category": "專業選修",
+      "subCategory": "",
+      "name": "機器學習應用",
+      "credits": 3
     }
   ],
   "thresholds": {
