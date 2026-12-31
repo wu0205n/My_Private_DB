@@ -230,6 +230,13 @@
       "subCategory": "",
       "name": "機器學習應用",
       "credits": 3
+    },
+    {
+      "semester": "115-2",
+      "category": "專業必修",
+      "subCategory": "",
+      "name": "專題製作（二）",
+      "credits": 1
     }
   ],
   "thresholds": {
