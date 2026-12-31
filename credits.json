@@ -251,6 +251,13 @@
       "subCategory": "",
       "name": "全民國防教育軍事訓練-防衛動員",
       "credits": 0
+    },
+    {
+      "semester": "115-2",
+      "category": "通識",
+      "subCategory": "經典與當代社會",
+      "name": "中文表達與溝通",
+      "credits": 2
     }
   ],
   "thresholds": {
