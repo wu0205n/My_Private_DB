@@ -181,6 +181,13 @@
       "subCategory": "體育",
       "name": "體育（桌球）",
       "credits": 1
+    },
+    {
+      "semester": "115-2",
+      "category": "專業必修",
+      "subCategory": "",
+      "name": "資訊安全",
+      "credits": 3
     }
   ],
   "thresholds": {
